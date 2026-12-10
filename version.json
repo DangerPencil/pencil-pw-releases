@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
-  "buildNumber": 1,
-  "notes": "First release: an encrypted password locker for one person on this device, with fingerprint or Windows Hello unlock, Persons with document photos, and a password generator.",
-  "apkUrl": "https://github.com/DangerPencil/pencil-pw-releases/releases/download/v0.1.0/PencilPW-0.1.0.apk",
-  "apkSha256": "cc5d2639fc648b0f949e7f729d0fd0f54b0e0377be029ce214c0a0713aeef081",
-  "windowsUrl": "https://github.com/DangerPencil/pencil-pw-releases/releases/download/v0.1.0/PencilPW-Setup-0.1.0.exe",
-  "windowsSha256": "2868ad0b5acac21be2da816f67c54108ffb6cd8b8c64e8ca8fc61d8c6e2897a3"
+  "version": "0.2.0",
+  "buildNumber": 2,
+  "notes": "Share one locker with your household through OneDrive: invite family members, keep items or fields Parents only, sync between devices, and print a recovery sheet.",
+  "apkUrl": "https://github.com/DangerPencil/pencil-pw-releases/releases/download/v0.2.0/PencilPW-0.2.0.apk",
+  "apkSha256": "15d97a4c5ec764d656d4714a691a81d05e4bc5d9fe3845610b322e5aa663c22d",
+  "windowsUrl": "https://github.com/DangerPencil/pencil-pw-releases/releases/download/v0.2.0/PencilPW-Setup-0.2.0.exe",
+  "windowsSha256": "aa399008898b01027192b4561e4d686b37b55f6ee0bfee1245e2ec3af106a997"
 }
